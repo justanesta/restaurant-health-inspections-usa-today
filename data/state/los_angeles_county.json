@@ -3,13 +3,13 @@
   "stages": {
     "extract": {
       "status": "success",
-      "at": "2026-11-23T11:01:19.536602+00:00",
+      "at": "2026-11-30T11:01:36.973450+00:00",
       "records": 400,
       "fingerprint": "29ccd46f295651f5",
       "missing_expected": [],
       "error_report": null,
       "window_days": 90,
-      "cutoff": "2026-08-25",
+      "cutoff": "2026-09-01",
       "violation_rows": 1762
     },
     "transform": {
@@ -26,5 +26,5 @@
       "contributed": 400
     }
   },
-  "updated_at": "2026-11-23T11:01:55.476790+00:00"
+  "updated_at": "2026-11-30T11:01:36.973465+00:00"
 }

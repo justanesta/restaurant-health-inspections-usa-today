@@ -3,12 +3,12 @@
   "stages": {
     "extract": {
       "status": "success",
-      "at": "2026-11-23T11:01:20.146975+00:00",
-      "records": 35,
+      "at": "2026-11-30T11:01:37.356634+00:00",
+      "records": 42,
       "fingerprint": "5253ecf312f26ac2",
       "missing_expected": [],
       "error_report": null,
-      "report_week": "November 08, 2026 to November 14, 2026",
+      "report_week": "November 15, 2026 to November 21, 2026",
       "scope": "summary_table"
     },
     "transform": {
@@ -25,5 +25,5 @@
       "contributed": 35
     }
   },
-  "updated_at": "2026-11-23T11:01:55.476943+00:00"
+  "updated_at": "2026-11-30T11:01:37.356639+00:00"
 }
