@@ -13,9 +13,9 @@
     },
     "transform": {
       "status": "success",
-      "at": "2026-11-30T11:01:54.135618+00:00",
-      "records_in": 42,
-      "records_out": 42,
+      "at": "2026-12-07T11:01:57.092506+00:00",
+      "records_in": 0,
+      "records_out": 0,
       "validation_errors": 0,
       "error_report": null
     },
@@ -25,5 +25,5 @@
       "contributed": 42
     }
   },
-  "updated_at": "2026-12-07T11:01:39.349981+00:00"
+  "updated_at": "2026-12-07T11:01:57.092511+00:00"
 }

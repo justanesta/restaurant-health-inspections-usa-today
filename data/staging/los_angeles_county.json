@@ -66,9 +66,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.081789Z"
+    "ingested_at": "2026-12-07T11:01:57.059512Z"
   },
   {
     "schema_version": "0.1.0",
@@ -137,9 +137,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.081897Z"
+    "ingested_at": "2026-12-07T11:01:57.059582Z"
   },
   {
     "schema_version": "0.1.0",
@@ -208,9 +208,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.081972Z"
+    "ingested_at": "2026-12-07T11:01:57.059626Z"
   },
   {
     "schema_version": "0.1.0",
@@ -286,9 +286,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.082038Z"
+    "ingested_at": "2026-12-07T11:01:57.059664Z"
   },
   {
     "schema_version": "0.1.0",
@@ -378,9 +378,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.082099Z"
+    "ingested_at": "2026-12-07T11:01:57.059698Z"
   },
   {
     "schema_version": "0.1.0",
@@ -442,9 +442,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.082174Z"
+    "ingested_at": "2026-12-07T11:01:57.059731Z"
   },
   {
     "schema_version": "0.1.0",
@@ -506,9 +506,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.082230Z"
+    "ingested_at": "2026-12-07T11:01:57.059762Z"
   },
   {
     "schema_version": "0.1.0",
@@ -591,9 +591,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.082279Z"
+    "ingested_at": "2026-12-07T11:01:57.059792Z"
   },
   {
     "schema_version": "0.1.0",
@@ -648,9 +648,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.082349Z"
+    "ingested_at": "2026-12-07T11:01:57.059822Z"
   },
   {
     "schema_version": "0.1.0",
@@ -719,9 +719,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.082404Z"
+    "ingested_at": "2026-12-07T11:01:57.059851Z"
   },
   {
     "schema_version": "0.1.0",
@@ -783,9 +783,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.082452Z"
+    "ingested_at": "2026-12-07T11:01:57.059880Z"
   },
   {
     "schema_version": "0.1.0",
@@ -868,9 +868,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.082499Z"
+    "ingested_at": "2026-12-07T11:01:57.059935Z"
   },
   {
     "schema_version": "0.1.0",
@@ -953,9 +953,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.082547Z"
+    "ingested_at": "2026-12-07T11:01:57.059968Z"
   },
   {
     "schema_version": "0.1.0",
@@ -1031,9 +1031,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.082593Z"
+    "ingested_at": "2026-12-07T11:01:57.059998Z"
   },
   {
     "schema_version": "0.1.0",
@@ -1137,9 +1137,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.082640Z"
+    "ingested_at": "2026-12-07T11:01:57.060027Z"
   },
   {
     "schema_version": "0.1.0",
@@ -1208,9 +1208,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.082686Z"
+    "ingested_at": "2026-12-07T11:01:57.060055Z"
   },
   {
     "schema_version": "0.1.0",
@@ -1356,9 +1356,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.082732Z"
+    "ingested_at": "2026-12-07T11:01:57.060084Z"
   },
   {
     "schema_version": "0.1.0",
@@ -1448,9 +1448,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.082777Z"
+    "ingested_at": "2026-12-07T11:01:57.060113Z"
   },
   {
     "schema_version": "0.1.0",
@@ -1547,9 +1547,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.082822Z"
+    "ingested_at": "2026-12-07T11:01:57.060141Z"
   },
   {
     "schema_version": "0.1.0",
@@ -1597,9 +1597,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.082866Z"
+    "ingested_at": "2026-12-07T11:01:57.060169Z"
   },
   {
     "schema_version": "0.1.0",
@@ -1639,9 +1639,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.082911Z"
+    "ingested_at": "2026-12-07T11:01:57.060199Z"
   },
   {
     "schema_version": "0.1.0",
@@ -1724,9 +1724,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.082977Z"
+    "ingested_at": "2026-12-07T11:01:57.060228Z"
   },
   {
     "schema_version": "0.1.0",
@@ -1816,9 +1816,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.083030Z"
+    "ingested_at": "2026-12-07T11:01:57.060285Z"
   },
   {
     "schema_version": "0.1.0",
@@ -1908,9 +1908,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.083083Z"
+    "ingested_at": "2026-12-07T11:01:57.060317Z"
   },
   {
     "schema_version": "0.1.0",
@@ -2014,9 +2014,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.083134Z"
+    "ingested_at": "2026-12-07T11:01:57.060346Z"
   },
   {
     "schema_version": "0.1.0",
@@ -2099,9 +2099,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.083181Z"
+    "ingested_at": "2026-12-07T11:01:57.060374Z"
   },
   {
     "schema_version": "0.1.0",
@@ -2198,9 +2198,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.083229Z"
+    "ingested_at": "2026-12-07T11:01:57.060405Z"
   },
   {
     "schema_version": "0.1.0",
@@ -2269,9 +2269,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.083274Z"
+    "ingested_at": "2026-12-07T11:01:57.060434Z"
   },
   {
     "schema_version": "0.1.0",
@@ -2326,9 +2326,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.083338Z"
+    "ingested_at": "2026-12-07T11:01:57.060463Z"
   },
   {
     "schema_version": "0.1.0",
@@ -2397,9 +2397,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.083393Z"
+    "ingested_at": "2026-12-07T11:01:57.060492Z"
   },
   {
     "schema_version": "0.1.0",
@@ -2468,9 +2468,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.083439Z"
+    "ingested_at": "2026-12-07T11:01:57.060520Z"
   },
   {
     "schema_version": "0.1.0",
@@ -2525,9 +2525,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.083485Z"
+    "ingested_at": "2026-12-07T11:01:57.060548Z"
   },
   {
     "schema_version": "0.1.0",
@@ -2596,9 +2596,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.083529Z"
+    "ingested_at": "2026-12-07T11:01:57.060575Z"
   },
   {
     "schema_version": "0.1.0",
@@ -2660,9 +2660,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.083575Z"
+    "ingested_at": "2026-12-07T11:01:57.060603Z"
   },
   {
     "schema_version": "0.1.0",
@@ -2731,9 +2731,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.083619Z"
+    "ingested_at": "2026-12-07T11:01:57.060631Z"
   },
   {
     "schema_version": "0.1.0",
@@ -2809,9 +2809,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.083664Z"
+    "ingested_at": "2026-12-07T11:01:57.060659Z"
   },
   {
     "schema_version": "0.1.0",
@@ -2873,9 +2873,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.083710Z"
+    "ingested_at": "2026-12-07T11:01:57.060689Z"
   },
   {
     "schema_version": "0.1.0",
@@ -2930,9 +2930,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.083754Z"
+    "ingested_at": "2026-12-07T11:01:57.060718Z"
   },
   {
     "schema_version": "0.1.0",
@@ -2994,9 +2994,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.083797Z"
+    "ingested_at": "2026-12-07T11:01:57.060747Z"
   },
   {
     "schema_version": "0.1.0",
@@ -3086,9 +3086,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.083842Z"
+    "ingested_at": "2026-12-07T11:01:57.060775Z"
   },
   {
     "schema_version": "0.1.0",
@@ -3150,9 +3150,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.083886Z"
+    "ingested_at": "2026-12-07T11:01:57.060803Z"
   },
   {
     "schema_version": "0.1.0",
@@ -3235,9 +3235,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.083932Z"
+    "ingested_at": "2026-12-07T11:01:57.060831Z"
   },
   {
     "schema_version": "0.1.0",
@@ -3306,9 +3306,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.083976Z"
+    "ingested_at": "2026-12-07T11:01:57.060859Z"
   },
   {
     "schema_version": "0.1.0",
@@ -3384,9 +3384,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.084020Z"
+    "ingested_at": "2026-12-07T11:01:57.060887Z"
   },
   {
     "schema_version": "0.1.0",
@@ -3476,9 +3476,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.084065Z"
+    "ingested_at": "2026-12-07T11:01:57.060942Z"
   },
   {
     "schema_version": "0.1.0",
@@ -3540,9 +3540,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.084107Z"
+    "ingested_at": "2026-12-07T11:01:57.060974Z"
   },
   {
     "schema_version": "0.1.0",
@@ -3611,9 +3611,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.084152Z"
+    "ingested_at": "2026-12-07T11:01:57.061003Z"
   },
   {
     "schema_version": "0.1.0",
@@ -3668,9 +3668,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.084204Z"
+    "ingested_at": "2026-12-07T11:01:57.061031Z"
   },
   {
     "schema_version": "0.1.0",
@@ -3725,9 +3725,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.084251Z"
+    "ingested_at": "2026-12-07T11:01:57.061059Z"
   },
   {
     "schema_version": "0.1.0",
@@ -3908,9 +3908,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.084300Z"
+    "ingested_at": "2026-12-07T11:01:57.061089Z"
   },
   {
     "schema_version": "0.1.0",
@@ -4000,9 +4000,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.084361Z"
+    "ingested_at": "2026-12-07T11:01:57.061117Z"
   },
   {
     "schema_version": "0.1.0",
@@ -4071,9 +4071,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.084411Z"
+    "ingested_at": "2026-12-07T11:01:57.061145Z"
   },
   {
     "schema_version": "0.1.0",
@@ -4142,9 +4142,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.084460Z"
+    "ingested_at": "2026-12-07T11:01:57.061174Z"
   },
   {
     "schema_version": "0.1.0",
@@ -4227,9 +4227,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.084507Z"
+    "ingested_at": "2026-12-07T11:01:57.061204Z"
   },
   {
     "schema_version": "0.1.0",
@@ -4319,9 +4319,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.084554Z"
+    "ingested_at": "2026-12-07T11:01:57.061232Z"
   },
   {
     "schema_version": "0.1.0",
@@ -4390,9 +4390,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.084599Z"
+    "ingested_at": "2026-12-07T11:01:57.061259Z"
   },
   {
     "schema_version": "0.1.0",
@@ -4461,9 +4461,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.084692Z"
+    "ingested_at": "2026-12-07T11:01:57.061287Z"
   },
   {
     "schema_version": "0.1.0",
@@ -4525,9 +4525,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.084744Z"
+    "ingested_at": "2026-12-07T11:01:57.061315Z"
   },
   {
     "schema_version": "0.1.0",
@@ -4575,9 +4575,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.084792Z"
+    "ingested_at": "2026-12-07T11:01:57.061343Z"
   },
   {
     "schema_version": "0.1.0",
@@ -4632,9 +4632,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.084839Z"
+    "ingested_at": "2026-12-07T11:01:57.061370Z"
   },
   {
     "schema_version": "0.1.0",
@@ -4696,9 +4696,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.084886Z"
+    "ingested_at": "2026-12-07T11:01:57.061397Z"
   },
   {
     "schema_version": "0.1.0",
@@ -4753,9 +4753,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.084932Z"
+    "ingested_at": "2026-12-07T11:01:57.061425Z"
   },
   {
     "schema_version": "0.1.0",
@@ -4845,9 +4845,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.084979Z"
+    "ingested_at": "2026-12-07T11:01:57.061453Z"
   },
   {
     "schema_version": "0.1.0",
@@ -4972,9 +4972,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.085024Z"
+    "ingested_at": "2026-12-07T11:01:57.061480Z"
   },
   {
     "schema_version": "0.1.0",
@@ -5029,9 +5029,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.085068Z"
+    "ingested_at": "2026-12-07T11:01:57.061507Z"
   },
   {
     "schema_version": "0.1.0",
@@ -5121,9 +5121,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.085116Z"
+    "ingested_at": "2026-12-07T11:01:57.061535Z"
   },
   {
     "schema_version": "0.1.0",
@@ -5199,9 +5199,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.085162Z"
+    "ingested_at": "2026-12-07T11:01:57.061562Z"
   },
   {
     "schema_version": "0.1.0",
@@ -5270,9 +5270,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.085207Z"
+    "ingested_at": "2026-12-07T11:01:57.061590Z"
   },
   {
     "schema_version": "0.1.0",
@@ -5327,9 +5327,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.085251Z"
+    "ingested_at": "2026-12-07T11:01:57.061618Z"
   },
   {
     "schema_version": "0.1.0",
@@ -5391,9 +5391,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.085296Z"
+    "ingested_at": "2026-12-07T11:01:57.061646Z"
   },
   {
     "schema_version": "0.1.0",
@@ -5469,9 +5469,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.085391Z"
+    "ingested_at": "2026-12-07T11:01:57.061678Z"
   },
   {
     "schema_version": "0.1.0",
@@ -5533,9 +5533,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.085442Z"
+    "ingested_at": "2026-12-07T11:01:57.061706Z"
   },
   {
     "schema_version": "0.1.0",
@@ -5611,9 +5611,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.085488Z"
+    "ingested_at": "2026-12-07T11:01:57.061733Z"
   },
   {
     "schema_version": "0.1.0",
@@ -5710,9 +5710,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.085535Z"
+    "ingested_at": "2026-12-07T11:01:57.061759Z"
   },
   {
     "schema_version": "0.1.0",
@@ -5795,9 +5795,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.085581Z"
+    "ingested_at": "2026-12-07T11:01:57.061786Z"
   },
   {
     "schema_version": "0.1.0",
@@ -5880,9 +5880,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.085626Z"
+    "ingested_at": "2026-12-07T11:01:57.061813Z"
   },
   {
     "schema_version": "0.1.0",
@@ -6035,9 +6035,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.085672Z"
+    "ingested_at": "2026-12-07T11:01:57.061841Z"
   },
   {
     "schema_version": "0.1.0",
@@ -6106,9 +6106,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.085723Z"
+    "ingested_at": "2026-12-07T11:01:57.061869Z"
   },
   {
     "schema_version": "0.1.0",
@@ -6163,9 +6163,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.085768Z"
+    "ingested_at": "2026-12-07T11:01:57.061907Z"
   },
   {
     "schema_version": "0.1.0",
@@ -6248,9 +6248,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.085814Z"
+    "ingested_at": "2026-12-07T11:01:57.061936Z"
   },
   {
     "schema_version": "0.1.0",
@@ -6340,9 +6340,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.085859Z"
+    "ingested_at": "2026-12-07T11:01:57.061964Z"
   },
   {
     "schema_version": "0.1.0",
@@ -6432,9 +6432,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.085905Z"
+    "ingested_at": "2026-12-07T11:01:57.061990Z"
   },
   {
     "schema_version": "0.1.0",
@@ -6531,9 +6531,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.085949Z"
+    "ingested_at": "2026-12-07T11:01:57.062017Z"
   },
   {
     "schema_version": "0.1.0",
@@ -6623,9 +6623,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.085992Z"
+    "ingested_at": "2026-12-07T11:01:57.062044Z"
   },
   {
     "schema_version": "0.1.0",
@@ -6665,9 +6665,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.086036Z"
+    "ingested_at": "2026-12-07T11:01:57.062071Z"
   },
   {
     "schema_version": "0.1.0",
@@ -6771,9 +6771,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.086084Z"
+    "ingested_at": "2026-12-07T11:01:57.062098Z"
   },
   {
     "schema_version": "0.1.0",
@@ -6813,9 +6813,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.086129Z"
+    "ingested_at": "2026-12-07T11:01:57.062126Z"
   },
   {
     "schema_version": "0.1.0",
@@ -6898,9 +6898,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.086176Z"
+    "ingested_at": "2026-12-07T11:01:57.062156Z"
   },
   {
     "schema_version": "0.1.0",
@@ -6976,9 +6976,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.086220Z"
+    "ingested_at": "2026-12-07T11:01:57.062184Z"
   },
   {
     "schema_version": "0.1.0",
@@ -7040,9 +7040,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.086265Z"
+    "ingested_at": "2026-12-07T11:01:57.062212Z"
   },
   {
     "schema_version": "0.1.0",
@@ -7132,9 +7132,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.086309Z"
+    "ingested_at": "2026-12-07T11:01:57.062240Z"
   },
   {
     "schema_version": "0.1.0",
@@ -7203,9 +7203,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.086391Z"
+    "ingested_at": "2026-12-07T11:01:57.062268Z"
   },
   {
     "schema_version": "0.1.0",
@@ -7288,9 +7288,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.086440Z"
+    "ingested_at": "2026-12-07T11:01:57.062295Z"
   },
   {
     "schema_version": "0.1.0",
@@ -7373,9 +7373,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.086489Z"
+    "ingested_at": "2026-12-07T11:01:57.062322Z"
   },
   {
     "schema_version": "0.1.0",
@@ -7444,9 +7444,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.086573Z"
+    "ingested_at": "2026-12-07T11:01:57.062349Z"
   },
   {
     "schema_version": "0.1.0",
@@ -7550,9 +7550,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.086623Z"
+    "ingested_at": "2026-12-07T11:01:57.062376Z"
   },
   {
     "schema_version": "0.1.0",
@@ -7607,9 +7607,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.086672Z"
+    "ingested_at": "2026-12-07T11:01:57.062403Z"
   },
   {
     "schema_version": "0.1.0",
@@ -7741,9 +7741,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.086719Z"
+    "ingested_at": "2026-12-07T11:01:57.062430Z"
   },
   {
     "schema_version": "0.1.0",
@@ -7819,9 +7819,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.086768Z"
+    "ingested_at": "2026-12-07T11:01:57.062457Z"
   },
   {
     "schema_version": "0.1.0",
@@ -7861,9 +7861,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.086814Z"
+    "ingested_at": "2026-12-07T11:01:57.062484Z"
   },
   {
     "schema_version": "0.1.0",
@@ -7967,9 +7967,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.086860Z"
+    "ingested_at": "2026-12-07T11:01:57.062511Z"
   },
   {
     "schema_version": "0.1.0",
@@ -8024,9 +8024,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.086904Z"
+    "ingested_at": "2026-12-07T11:01:57.062538Z"
   },
   {
     "schema_version": "0.1.0",
@@ -8109,9 +8109,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.086950Z"
+    "ingested_at": "2026-12-07T11:01:57.062566Z"
   },
   {
     "schema_version": "0.1.0",
@@ -8194,9 +8194,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.086993Z"
+    "ingested_at": "2026-12-07T11:01:57.062594Z"
   },
   {
     "schema_version": "0.1.0",
@@ -8258,9 +8258,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.087038Z"
+    "ingested_at": "2026-12-07T11:01:57.062622Z"
   },
   {
     "schema_version": "0.1.0",
@@ -8322,9 +8322,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.087083Z"
+    "ingested_at": "2026-12-07T11:01:57.062650Z"
   },
   {
     "schema_version": "0.1.0",
@@ -8414,9 +8414,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.087129Z"
+    "ingested_at": "2026-12-07T11:01:57.062678Z"
   },
   {
     "schema_version": "0.1.0",
@@ -8485,9 +8485,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.087176Z"
+    "ingested_at": "2026-12-07T11:01:57.062706Z"
   },
   {
     "schema_version": "0.1.0",
@@ -8577,9 +8577,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.087221Z"
+    "ingested_at": "2026-12-07T11:01:57.062737Z"
   },
   {
     "schema_version": "0.1.0",
@@ -8648,9 +8648,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.087265Z"
+    "ingested_at": "2026-12-07T11:01:57.062767Z"
   },
   {
     "schema_version": "0.1.0",
@@ -8712,9 +8712,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.087309Z"
+    "ingested_at": "2026-12-07T11:01:57.062795Z"
   },
   {
     "schema_version": "0.1.0",
@@ -8804,9 +8804,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.087371Z"
+    "ingested_at": "2026-12-07T11:01:57.062824Z"
   },
   {
     "schema_version": "0.1.0",
@@ -8861,9 +8861,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.087418Z"
+    "ingested_at": "2026-12-07T11:01:57.062852Z"
   },
   {
     "schema_version": "0.1.0",
@@ -8918,9 +8918,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.087461Z"
+    "ingested_at": "2026-12-07T11:01:57.062880Z"
   },
   {
     "schema_version": "0.1.0",
@@ -8960,9 +8960,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.087506Z"
+    "ingested_at": "2026-12-07T11:01:57.062933Z"
   },
   {
     "schema_version": "0.1.0",
@@ -9038,9 +9038,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.087553Z"
+    "ingested_at": "2026-12-07T11:01:57.062965Z"
   },
   {
     "schema_version": "0.1.0",
@@ -9137,9 +9137,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.087600Z"
+    "ingested_at": "2026-12-07T11:01:57.062994Z"
   },
   {
     "schema_version": "0.1.0",
@@ -9194,9 +9194,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.087646Z"
+    "ingested_at": "2026-12-07T11:01:57.063022Z"
   },
   {
     "schema_version": "0.1.0",
@@ -9279,9 +9279,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.087692Z"
+    "ingested_at": "2026-12-07T11:01:57.063051Z"
   },
   {
     "schema_version": "0.1.0",
@@ -9364,9 +9364,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.087737Z"
+    "ingested_at": "2026-12-07T11:01:57.063079Z"
   },
   {
     "schema_version": "0.1.0",
@@ -9449,9 +9449,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.087785Z"
+    "ingested_at": "2026-12-07T11:01:57.063108Z"
   },
   {
     "schema_version": "0.1.0",
@@ -9534,9 +9534,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.087830Z"
+    "ingested_at": "2026-12-07T11:01:57.063136Z"
   },
   {
     "schema_version": "0.1.0",
@@ -9605,9 +9605,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.087874Z"
+    "ingested_at": "2026-12-07T11:01:57.063165Z"
   },
   {
     "schema_version": "0.1.0",
@@ -9669,9 +9669,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.087920Z"
+    "ingested_at": "2026-12-07T11:01:57.063194Z"
   },
   {
     "schema_version": "0.1.0",
@@ -9747,9 +9747,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.087963Z"
+    "ingested_at": "2026-12-07T11:01:57.063222Z"
   },
   {
     "schema_version": "0.1.0",
@@ -9832,9 +9832,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.088006Z"
+    "ingested_at": "2026-12-07T11:01:57.063250Z"
   },
   {
     "schema_version": "0.1.0",
@@ -9889,9 +9889,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.088050Z"
+    "ingested_at": "2026-12-07T11:01:57.063277Z"
   },
   {
     "schema_version": "0.1.0",
@@ -9946,9 +9946,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.088092Z"
+    "ingested_at": "2026-12-07T11:01:57.063304Z"
   },
   {
     "schema_version": "0.1.0",
@@ -10010,9 +10010,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.088135Z"
+    "ingested_at": "2026-12-07T11:01:57.063331Z"
   },
   {
     "schema_version": "0.1.0",
@@ -10088,9 +10088,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.088179Z"
+    "ingested_at": "2026-12-07T11:01:57.063359Z"
   },
   {
     "schema_version": "0.1.0",
@@ -10166,9 +10166,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.088222Z"
+    "ingested_at": "2026-12-07T11:01:57.063386Z"
   },
   {
     "schema_version": "0.1.0",
@@ -10244,9 +10244,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.088265Z"
+    "ingested_at": "2026-12-07T11:01:57.063413Z"
   },
   {
     "schema_version": "0.1.0",
@@ -10315,9 +10315,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.088307Z"
+    "ingested_at": "2026-12-07T11:01:57.063441Z"
   },
   {
     "schema_version": "0.1.0",
@@ -10414,9 +10414,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.088367Z"
+    "ingested_at": "2026-12-07T11:01:57.063468Z"
   },
   {
     "schema_version": "0.1.0",
@@ -10478,9 +10478,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.088413Z"
+    "ingested_at": "2026-12-07T11:01:57.063495Z"
   },
   {
     "schema_version": "0.1.0",
@@ -10535,9 +10535,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.088459Z"
+    "ingested_at": "2026-12-07T11:01:57.063522Z"
   },
   {
     "schema_version": "0.1.0",
@@ -10634,9 +10634,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.088504Z"
+    "ingested_at": "2026-12-07T11:01:57.063549Z"
   },
   {
     "schema_version": "0.1.0",
@@ -10684,9 +10684,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.088550Z"
+    "ingested_at": "2026-12-07T11:01:57.063577Z"
   },
   {
     "schema_version": "0.1.0",
@@ -10762,9 +10762,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.088594Z"
+    "ingested_at": "2026-12-07T11:01:57.063608Z"
   },
   {
     "schema_version": "0.1.0",
@@ -10840,9 +10840,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.088640Z"
+    "ingested_at": "2026-12-07T11:01:57.063635Z"
   },
   {
     "schema_version": "0.1.0",
@@ -10911,9 +10911,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.088684Z"
+    "ingested_at": "2026-12-07T11:01:57.063663Z"
   },
   {
     "schema_version": "0.1.0",
@@ -10953,9 +10953,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.088726Z"
+    "ingested_at": "2026-12-07T11:01:57.063690Z"
   },
   {
     "schema_version": "0.1.0",
@@ -11024,9 +11024,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.088771Z"
+    "ingested_at": "2026-12-07T11:01:57.063718Z"
   },
   {
     "schema_version": "0.1.0",
@@ -11102,9 +11102,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.088815Z"
+    "ingested_at": "2026-12-07T11:01:57.063746Z"
   },
   {
     "schema_version": "0.1.0",
@@ -11159,9 +11159,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.088860Z"
+    "ingested_at": "2026-12-07T11:01:57.063773Z"
   },
   {
     "schema_version": "0.1.0",
@@ -11237,9 +11237,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.088904Z"
+    "ingested_at": "2026-12-07T11:01:57.063803Z"
   },
   {
     "schema_version": "0.1.0",
@@ -11301,9 +11301,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.088949Z"
+    "ingested_at": "2026-12-07T11:01:57.063831Z"
   },
   {
     "schema_version": "0.1.0",
@@ -11386,9 +11386,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.088993Z"
+    "ingested_at": "2026-12-07T11:01:57.063858Z"
   },
   {
     "schema_version": "0.1.0",
@@ -11513,9 +11513,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.089039Z"
+    "ingested_at": "2026-12-07T11:01:57.063886Z"
   },
   {
     "schema_version": "0.1.0",
@@ -11577,9 +11577,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.089085Z"
+    "ingested_at": "2026-12-07T11:01:57.063945Z"
   },
   {
     "schema_version": "0.1.0",
@@ -11669,9 +11669,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.089129Z"
+    "ingested_at": "2026-12-07T11:01:57.063975Z"
   },
   {
     "schema_version": "0.1.0",
@@ -11711,9 +11711,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.089172Z"
+    "ingested_at": "2026-12-07T11:01:57.064003Z"
   },
   {
     "schema_version": "0.1.0",
@@ -11789,9 +11789,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.089216Z"
+    "ingested_at": "2026-12-07T11:01:57.064031Z"
   },
   {
     "schema_version": "0.1.0",
@@ -11881,9 +11881,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.089261Z"
+    "ingested_at": "2026-12-07T11:01:57.064058Z"
   },
   {
     "schema_version": "0.1.0",
@@ -11959,9 +11959,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.089305Z"
+    "ingested_at": "2026-12-07T11:01:57.064086Z"
   },
   {
     "schema_version": "0.1.0",
@@ -12051,9 +12051,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.089364Z"
+    "ingested_at": "2026-12-07T11:01:57.064116Z"
   },
   {
     "schema_version": "0.1.0",
@@ -12108,9 +12108,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.089411Z"
+    "ingested_at": "2026-12-07T11:01:57.064143Z"
   },
   {
     "schema_version": "0.1.0",
@@ -12186,9 +12186,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.089456Z"
+    "ingested_at": "2026-12-07T11:01:57.064170Z"
   },
   {
     "schema_version": "0.1.0",
@@ -12228,9 +12228,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.089500Z"
+    "ingested_at": "2026-12-07T11:01:57.064197Z"
   },
   {
     "schema_version": "0.1.0",
@@ -12313,9 +12313,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.089549Z"
+    "ingested_at": "2026-12-07T11:01:57.064226Z"
   },
   {
     "schema_version": "0.1.0",
@@ -12370,9 +12370,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.089595Z"
+    "ingested_at": "2026-12-07T11:01:57.064253Z"
   },
   {
     "schema_version": "0.1.0",
@@ -12420,9 +12420,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.089639Z"
+    "ingested_at": "2026-12-07T11:01:57.064280Z"
   },
   {
     "schema_version": "0.1.0",
@@ -12477,9 +12477,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.089682Z"
+    "ingested_at": "2026-12-07T11:01:57.064307Z"
   },
   {
     "schema_version": "0.1.0",
@@ -12541,9 +12541,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.089727Z"
+    "ingested_at": "2026-12-07T11:01:57.064334Z"
   },
   {
     "schema_version": "0.1.0",
@@ -12654,9 +12654,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.089772Z"
+    "ingested_at": "2026-12-07T11:01:57.064360Z"
   },
   {
     "schema_version": "0.1.0",
@@ -12746,9 +12746,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.089817Z"
+    "ingested_at": "2026-12-07T11:01:57.064389Z"
   },
   {
     "schema_version": "0.1.0",
@@ -12788,9 +12788,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.089862Z"
+    "ingested_at": "2026-12-07T11:01:57.064417Z"
   },
   {
     "schema_version": "0.1.0",
@@ -12880,9 +12880,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.089906Z"
+    "ingested_at": "2026-12-07T11:01:57.064461Z"
   },
   {
     "schema_version": "0.1.0",
@@ -12944,9 +12944,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.089951Z"
+    "ingested_at": "2026-12-07T11:01:57.064499Z"
   },
   {
     "schema_version": "0.1.0",
@@ -13001,9 +13001,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.089998Z"
+    "ingested_at": "2026-12-07T11:01:57.064531Z"
   },
   {
     "schema_version": "0.1.0",
@@ -13079,9 +13079,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.090046Z"
+    "ingested_at": "2026-12-07T11:01:57.064559Z"
   },
   {
     "schema_version": "0.1.0",
@@ -13248,9 +13248,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.090094Z"
+    "ingested_at": "2026-12-07T11:01:57.064588Z"
   },
   {
     "schema_version": "0.1.0",
@@ -13312,9 +13312,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.090142Z"
+    "ingested_at": "2026-12-07T11:01:57.064615Z"
   },
   {
     "schema_version": "0.1.0",
@@ -13376,9 +13376,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.090192Z"
+    "ingested_at": "2026-12-07T11:01:57.064644Z"
   },
   {
     "schema_version": "0.1.0",
@@ -13461,9 +13461,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.090239Z"
+    "ingested_at": "2026-12-07T11:01:57.064673Z"
   },
   {
     "schema_version": "0.1.0",
@@ -13546,9 +13546,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.090286Z"
+    "ingested_at": "2026-12-07T11:01:57.064700Z"
   },
   {
     "schema_version": "0.1.0",
@@ -13638,9 +13638,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.090345Z"
+    "ingested_at": "2026-12-07T11:01:57.064727Z"
   },
   {
     "schema_version": "0.1.0",
@@ -13716,9 +13716,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.090396Z"
+    "ingested_at": "2026-12-07T11:01:57.064754Z"
   },
   {
     "schema_version": "0.1.0",
@@ -13780,9 +13780,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.090442Z"
+    "ingested_at": "2026-12-07T11:01:57.064781Z"
   },
   {
     "schema_version": "0.1.0",
@@ -13858,9 +13858,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.090490Z"
+    "ingested_at": "2026-12-07T11:01:57.064809Z"
   },
   {
     "schema_version": "0.1.0",
@@ -13950,9 +13950,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.090536Z"
+    "ingested_at": "2026-12-07T11:01:57.064839Z"
   },
   {
     "schema_version": "0.1.0",
@@ -14007,9 +14007,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.090583Z"
+    "ingested_at": "2026-12-07T11:01:57.064866Z"
   },
   {
     "schema_version": "0.1.0",
@@ -14078,9 +14078,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.090629Z"
+    "ingested_at": "2026-12-07T11:01:57.064908Z"
   },
   {
     "schema_version": "0.1.0",
@@ -14149,9 +14149,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.090675Z"
+    "ingested_at": "2026-12-07T11:01:57.064946Z"
   },
   {
     "schema_version": "0.1.0",
@@ -14234,9 +14234,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.090722Z"
+    "ingested_at": "2026-12-07T11:01:57.064977Z"
   },
   {
     "schema_version": "0.1.0",
@@ -14305,9 +14305,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.090768Z"
+    "ingested_at": "2026-12-07T11:01:57.065004Z"
   },
   {
     "schema_version": "0.1.0",
@@ -14390,9 +14390,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.090811Z"
+    "ingested_at": "2026-12-07T11:01:57.065031Z"
   },
   {
     "schema_version": "0.1.0",
@@ -14517,9 +14517,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.090855Z"
+    "ingested_at": "2026-12-07T11:01:57.065058Z"
   },
   {
     "schema_version": "0.1.0",
@@ -14574,9 +14574,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.090900Z"
+    "ingested_at": "2026-12-07T11:01:57.065087Z"
   },
   {
     "schema_version": "0.1.0",
@@ -14638,9 +14638,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.090946Z"
+    "ingested_at": "2026-12-07T11:01:57.065117Z"
   },
   {
     "schema_version": "0.1.0",
@@ -14730,9 +14730,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.090990Z"
+    "ingested_at": "2026-12-07T11:01:57.065144Z"
   },
   {
     "schema_version": "0.1.0",
@@ -14836,9 +14836,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.091035Z"
+    "ingested_at": "2026-12-07T11:01:57.065170Z"
   },
   {
     "schema_version": "0.1.0",
@@ -14907,9 +14907,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.091079Z"
+    "ingested_at": "2026-12-07T11:01:57.065199Z"
   },
   {
     "schema_version": "0.1.0",
@@ -14999,9 +14999,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.091126Z"
+    "ingested_at": "2026-12-07T11:01:57.065225Z"
   },
   {
     "schema_version": "0.1.0",
@@ -15077,9 +15077,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.091171Z"
+    "ingested_at": "2026-12-07T11:01:57.065254Z"
   },
   {
     "schema_version": "0.1.0",
@@ -15119,9 +15119,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.091215Z"
+    "ingested_at": "2026-12-07T11:01:57.065300Z"
   },
   {
     "schema_version": "0.1.0",
@@ -15176,9 +15176,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.091259Z"
+    "ingested_at": "2026-12-07T11:01:57.065329Z"
   },
   {
     "schema_version": "0.1.0",
@@ -15240,9 +15240,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.091303Z"
+    "ingested_at": "2026-12-07T11:01:57.065356Z"
   },
   {
     "schema_version": "0.1.0",
@@ -15297,9 +15297,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.091360Z"
+    "ingested_at": "2026-12-07T11:01:57.065383Z"
   },
   {
     "schema_version": "0.1.0",
@@ -15396,9 +15396,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.091413Z"
+    "ingested_at": "2026-12-07T11:01:57.065412Z"
   },
   {
     "schema_version": "0.1.0",
@@ -15467,9 +15467,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.091462Z"
+    "ingested_at": "2026-12-07T11:01:57.065439Z"
   },
   {
     "schema_version": "0.1.0",
@@ -15573,9 +15573,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.091507Z"
+    "ingested_at": "2026-12-07T11:01:57.065468Z"
   },
   {
     "schema_version": "0.1.0",
@@ -15672,9 +15672,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.091554Z"
+    "ingested_at": "2026-12-07T11:01:57.065497Z"
   },
   {
     "schema_version": "0.1.0",
@@ -15750,9 +15750,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.091599Z"
+    "ingested_at": "2026-12-07T11:01:57.065525Z"
   },
   {
     "schema_version": "0.1.0",
@@ -15828,9 +15828,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.091644Z"
+    "ingested_at": "2026-12-07T11:01:57.065553Z"
   },
   {
     "schema_version": "0.1.0",
@@ -15920,9 +15920,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.091689Z"
+    "ingested_at": "2026-12-07T11:01:57.065581Z"
   },
   {
     "schema_version": "0.1.0",
@@ -16012,9 +16012,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.091734Z"
+    "ingested_at": "2026-12-07T11:01:57.065608Z"
   },
   {
     "schema_version": "0.1.0",
@@ -16146,9 +16146,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.091779Z"
+    "ingested_at": "2026-12-07T11:01:57.065635Z"
   },
   {
     "schema_version": "0.1.0",
@@ -16210,9 +16210,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.091823Z"
+    "ingested_at": "2026-12-07T11:01:57.065662Z"
   },
   {
     "schema_version": "0.1.0",
@@ -16252,9 +16252,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.091869Z"
+    "ingested_at": "2026-12-07T11:01:57.065691Z"
   },
   {
     "schema_version": "0.1.0",
@@ -16330,9 +16330,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.091914Z"
+    "ingested_at": "2026-12-07T11:01:57.065718Z"
   },
   {
     "schema_version": "0.1.0",
@@ -16372,9 +16372,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.091961Z"
+    "ingested_at": "2026-12-07T11:01:57.065745Z"
   },
   {
     "schema_version": "0.1.0",
@@ -16436,9 +16436,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.092009Z"
+    "ingested_at": "2026-12-07T11:01:57.065773Z"
   },
   {
     "schema_version": "0.1.0",
@@ -16493,9 +16493,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.092053Z"
+    "ingested_at": "2026-12-07T11:01:57.065805Z"
   },
   {
     "schema_version": "0.1.0",
@@ -16571,9 +16571,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.092097Z"
+    "ingested_at": "2026-12-07T11:01:57.065833Z"
   },
   {
     "schema_version": "0.1.0",
@@ -16656,9 +16656,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.092141Z"
+    "ingested_at": "2026-12-07T11:01:57.065860Z"
   },
   {
     "schema_version": "0.1.0",
@@ -16727,9 +16727,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.092187Z"
+    "ingested_at": "2026-12-07T11:01:57.065887Z"
   },
   {
     "schema_version": "0.1.0",
@@ -16791,9 +16791,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.092230Z"
+    "ingested_at": "2026-12-07T11:01:57.065923Z"
   },
   {
     "schema_version": "0.1.0",
@@ -16855,9 +16855,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.092273Z"
+    "ingested_at": "2026-12-07T11:01:57.065950Z"
   },
   {
     "schema_version": "0.1.0",
@@ -16912,9 +16912,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.092328Z"
+    "ingested_at": "2026-12-07T11:01:57.065978Z"
   },
   {
     "schema_version": "0.1.0",
@@ -16954,9 +16954,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.092382Z"
+    "ingested_at": "2026-12-07T11:01:57.066005Z"
   },
   {
     "schema_version": "0.1.0",
@@ -17018,9 +17018,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.092430Z"
+    "ingested_at": "2026-12-07T11:01:57.066032Z"
   },
   {
     "schema_version": "0.1.0",
@@ -17096,9 +17096,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.092477Z"
+    "ingested_at": "2026-12-07T11:01:57.066061Z"
   },
   {
     "schema_version": "0.1.0",
@@ -17181,9 +17181,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.092524Z"
+    "ingested_at": "2026-12-07T11:01:57.066090Z"
   },
   {
     "schema_version": "0.1.0",
@@ -17294,9 +17294,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.092572Z"
+    "ingested_at": "2026-12-07T11:01:57.066117Z"
   },
   {
     "schema_version": "0.1.0",
@@ -17372,9 +17372,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.092618Z"
+    "ingested_at": "2026-12-07T11:01:57.066144Z"
   },
   {
     "schema_version": "0.1.0",
@@ -17414,9 +17414,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.092663Z"
+    "ingested_at": "2026-12-07T11:01:57.066172Z"
   },
   {
     "schema_version": "0.1.0",
@@ -17456,9 +17456,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.092708Z"
+    "ingested_at": "2026-12-07T11:01:57.066199Z"
   },
   {
     "schema_version": "0.1.0",
@@ -17562,9 +17562,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.092753Z"
+    "ingested_at": "2026-12-07T11:01:57.066225Z"
   },
   {
     "schema_version": "0.1.0",
@@ -17626,9 +17626,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.092828Z"
+    "ingested_at": "2026-12-07T11:01:57.066255Z"
   },
   {
     "schema_version": "0.1.0",
@@ -17690,9 +17690,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.092872Z"
+    "ingested_at": "2026-12-07T11:01:57.066283Z"
   },
   {
     "schema_version": "0.1.0",
@@ -17789,9 +17789,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.092919Z"
+    "ingested_at": "2026-12-07T11:01:57.066315Z"
   },
   {
     "schema_version": "0.1.0",
@@ -17853,9 +17853,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.092963Z"
+    "ingested_at": "2026-12-07T11:01:57.066347Z"
   },
   {
     "schema_version": "0.1.0",
@@ -17910,9 +17910,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.093010Z"
+    "ingested_at": "2026-12-07T11:01:57.066377Z"
   },
   {
     "schema_version": "0.1.0",
@@ -17967,9 +17967,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.093059Z"
+    "ingested_at": "2026-12-07T11:01:57.066406Z"
   },
   {
     "schema_version": "0.1.0",
@@ -18024,9 +18024,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.093111Z"
+    "ingested_at": "2026-12-07T11:01:57.066434Z"
   },
   {
     "schema_version": "0.1.0",
@@ -18088,9 +18088,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.093157Z"
+    "ingested_at": "2026-12-07T11:01:57.066462Z"
   },
   {
     "schema_version": "0.1.0",
@@ -18145,9 +18145,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.093208Z"
+    "ingested_at": "2026-12-07T11:01:57.066490Z"
   },
   {
     "schema_version": "0.1.0",
@@ -18223,9 +18223,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.093253Z"
+    "ingested_at": "2026-12-07T11:01:57.066518Z"
   },
   {
     "schema_version": "0.1.0",
@@ -18315,9 +18315,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.093301Z"
+    "ingested_at": "2026-12-07T11:01:57.066549Z"
   },
   {
     "schema_version": "0.1.0",
@@ -18407,9 +18407,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.093362Z"
+    "ingested_at": "2026-12-07T11:01:57.066579Z"
   },
   {
     "schema_version": "0.1.0",
@@ -18478,9 +18478,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.093410Z"
+    "ingested_at": "2026-12-07T11:01:57.066608Z"
   },
   {
     "schema_version": "0.1.0",
@@ -18549,9 +18549,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.093458Z"
+    "ingested_at": "2026-12-07T11:01:57.066636Z"
   },
   {
     "schema_version": "0.1.0",
@@ -18627,9 +18627,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.093507Z"
+    "ingested_at": "2026-12-07T11:01:57.066665Z"
   },
   {
     "schema_version": "0.1.0",
@@ -18691,9 +18691,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.093552Z"
+    "ingested_at": "2026-12-07T11:01:57.066693Z"
   },
   {
     "schema_version": "0.1.0",
@@ -18797,9 +18797,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.093598Z"
+    "ingested_at": "2026-12-07T11:01:57.066721Z"
   },
   {
     "schema_version": "0.1.0",
@@ -18854,9 +18854,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.093645Z"
+    "ingested_at": "2026-12-07T11:01:57.066748Z"
   },
   {
     "schema_version": "0.1.0",
@@ -18925,9 +18925,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.093692Z"
+    "ingested_at": "2026-12-07T11:01:57.066776Z"
   },
   {
     "schema_version": "0.1.0",
@@ -18996,9 +18996,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.093736Z"
+    "ingested_at": "2026-12-07T11:01:57.066804Z"
   },
   {
     "schema_version": "0.1.0",
@@ -19053,9 +19053,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.093783Z"
+    "ingested_at": "2026-12-07T11:01:57.066833Z"
   },
   {
     "schema_version": "0.1.0",
@@ -19131,9 +19131,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.093843Z"
+    "ingested_at": "2026-12-07T11:01:57.066862Z"
   },
   {
     "schema_version": "0.1.0",
@@ -19188,9 +19188,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.093910Z"
+    "ingested_at": "2026-12-07T11:01:57.066897Z"
   },
   {
     "schema_version": "0.1.0",
@@ -19245,9 +19245,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.093968Z"
+    "ingested_at": "2026-12-07T11:01:57.066928Z"
   },
   {
     "schema_version": "0.1.0",
@@ -19309,9 +19309,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.094015Z"
+    "ingested_at": "2026-12-07T11:01:57.066956Z"
   },
   {
     "schema_version": "0.1.0",
@@ -19366,9 +19366,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.094062Z"
+    "ingested_at": "2026-12-07T11:01:57.066984Z"
   },
   {
     "schema_version": "0.1.0",
@@ -19416,9 +19416,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.094107Z"
+    "ingested_at": "2026-12-07T11:01:57.067011Z"
   },
   {
     "schema_version": "0.1.0",
@@ -19487,9 +19487,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.094152Z"
+    "ingested_at": "2026-12-07T11:01:57.067039Z"
   },
   {
     "schema_version": "0.1.0",
@@ -19537,9 +19537,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.094196Z"
+    "ingested_at": "2026-12-07T11:01:57.067066Z"
   },
   {
     "schema_version": "0.1.0",
@@ -19587,9 +19587,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.094240Z"
+    "ingested_at": "2026-12-07T11:01:57.067094Z"
   },
   {
     "schema_version": "0.1.0",
@@ -19637,9 +19637,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.094285Z"
+    "ingested_at": "2026-12-07T11:01:57.067122Z"
   },
   {
     "schema_version": "0.1.0",
@@ -19687,9 +19687,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.094363Z"
+    "ingested_at": "2026-12-07T11:01:57.067152Z"
   },
   {
     "schema_version": "0.1.0",
@@ -19744,9 +19744,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.094416Z"
+    "ingested_at": "2026-12-07T11:01:57.067179Z"
   },
   {
     "schema_version": "0.1.0",
@@ -19786,9 +19786,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.094465Z"
+    "ingested_at": "2026-12-07T11:01:57.067208Z"
   },
   {
     "schema_version": "0.1.0",
@@ -19843,9 +19843,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.094514Z"
+    "ingested_at": "2026-12-07T11:01:57.067235Z"
   },
   {
     "schema_version": "0.1.0",
@@ -19907,9 +19907,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.094559Z"
+    "ingested_at": "2026-12-07T11:01:57.067264Z"
   },
   {
     "schema_version": "0.1.0",
@@ -19992,9 +19992,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.094604Z"
+    "ingested_at": "2026-12-07T11:01:57.067291Z"
   },
   {
     "schema_version": "0.1.0",
@@ -20042,9 +20042,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.094649Z"
+    "ingested_at": "2026-12-07T11:01:57.067318Z"
   },
   {
     "schema_version": "0.1.0",
@@ -20099,9 +20099,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.094694Z"
+    "ingested_at": "2026-12-07T11:01:57.067345Z"
   },
   {
     "schema_version": "0.1.0",
@@ -20163,9 +20163,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.094738Z"
+    "ingested_at": "2026-12-07T11:01:57.067372Z"
   },
   {
     "schema_version": "0.1.0",
@@ -20220,9 +20220,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.094784Z"
+    "ingested_at": "2026-12-07T11:01:57.067401Z"
   },
   {
     "schema_version": "0.1.0",
@@ -20305,9 +20305,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.094830Z"
+    "ingested_at": "2026-12-07T11:01:57.067429Z"
   },
   {
     "schema_version": "0.1.0",
@@ -20362,9 +20362,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.094874Z"
+    "ingested_at": "2026-12-07T11:01:57.067456Z"
   },
   {
     "schema_version": "0.1.0",
@@ -20419,9 +20419,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.094919Z"
+    "ingested_at": "2026-12-07T11:01:57.067485Z"
   },
   {
     "schema_version": "0.1.0",
@@ -20490,9 +20490,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.094962Z"
+    "ingested_at": "2026-12-07T11:01:57.067512Z"
   },
   {
     "schema_version": "0.1.0",
@@ -20547,9 +20547,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.095006Z"
+    "ingested_at": "2026-12-07T11:01:57.067539Z"
   },
   {
     "schema_version": "0.1.0",
@@ -20604,9 +20604,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.095051Z"
+    "ingested_at": "2026-12-07T11:01:57.067567Z"
   },
   {
     "schema_version": "0.1.0",
@@ -20675,9 +20675,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.095096Z"
+    "ingested_at": "2026-12-07T11:01:57.067594Z"
   },
   {
     "schema_version": "0.1.0",
@@ -20732,9 +20732,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.095138Z"
+    "ingested_at": "2026-12-07T11:01:57.067622Z"
   },
   {
     "schema_version": "0.1.0",
@@ -20782,9 +20782,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.095180Z"
+    "ingested_at": "2026-12-07T11:01:57.067650Z"
   },
   {
     "schema_version": "0.1.0",
@@ -20839,9 +20839,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.095224Z"
+    "ingested_at": "2026-12-07T11:01:57.067680Z"
   },
   {
     "schema_version": "0.1.0",
@@ -20910,9 +20910,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.095270Z"
+    "ingested_at": "2026-12-07T11:01:57.067707Z"
   },
   {
     "schema_version": "0.1.0",
@@ -20974,9 +20974,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.095322Z"
+    "ingested_at": "2026-12-07T11:01:57.067734Z"
   },
   {
     "schema_version": "0.1.0",
@@ -21024,9 +21024,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.095374Z"
+    "ingested_at": "2026-12-07T11:01:57.067762Z"
   },
   {
     "schema_version": "0.1.0",
@@ -21081,9 +21081,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.095420Z"
+    "ingested_at": "2026-12-07T11:01:57.067790Z"
   },
   {
     "schema_version": "0.1.0",
@@ -21131,9 +21131,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.095464Z"
+    "ingested_at": "2026-12-07T11:01:57.067817Z"
   },
   {
     "schema_version": "0.1.0",
@@ -21195,9 +21195,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.095507Z"
+    "ingested_at": "2026-12-07T11:01:57.067845Z"
   },
   {
     "schema_version": "0.1.0",
@@ -21245,9 +21245,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.095551Z"
+    "ingested_at": "2026-12-07T11:01:57.067872Z"
   },
   {
     "schema_version": "0.1.0",
@@ -21295,9 +21295,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.095594Z"
+    "ingested_at": "2026-12-07T11:01:57.067916Z"
   },
   {
     "schema_version": "0.1.0",
@@ -21352,9 +21352,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.095638Z"
+    "ingested_at": "2026-12-07T11:01:57.067954Z"
   },
   {
     "schema_version": "0.1.0",
@@ -21402,9 +21402,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.095683Z"
+    "ingested_at": "2026-12-07T11:01:57.067985Z"
   },
   {
     "schema_version": "0.1.0",
@@ -21466,9 +21466,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.095730Z"
+    "ingested_at": "2026-12-07T11:01:57.068015Z"
   },
   {
     "schema_version": "0.1.0",
@@ -21508,9 +21508,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.095778Z"
+    "ingested_at": "2026-12-07T11:01:57.068045Z"
   },
   {
     "schema_version": "0.1.0",
@@ -21579,9 +21579,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.095825Z"
+    "ingested_at": "2026-12-07T11:01:57.068074Z"
   },
   {
     "schema_version": "0.1.0",
@@ -21664,9 +21664,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.095872Z"
+    "ingested_at": "2026-12-07T11:01:57.068112Z"
   },
   {
     "schema_version": "0.1.0",
@@ -21742,9 +21742,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.095918Z"
+    "ingested_at": "2026-12-07T11:01:57.068141Z"
   },
   {
     "schema_version": "0.1.0",
@@ -21799,9 +21799,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.095964Z"
+    "ingested_at": "2026-12-07T11:01:57.068169Z"
   },
   {
     "schema_version": "0.1.0",
@@ -21856,9 +21856,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.096009Z"
+    "ingested_at": "2026-12-07T11:01:57.068207Z"
   },
   {
     "schema_version": "0.1.0",
@@ -21920,9 +21920,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.096053Z"
+    "ingested_at": "2026-12-07T11:01:57.068235Z"
   },
   {
     "schema_version": "0.1.0",
@@ -22012,9 +22012,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.096098Z"
+    "ingested_at": "2026-12-07T11:01:57.068269Z"
   },
   {
     "schema_version": "0.1.0",
@@ -22104,9 +22104,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.096145Z"
+    "ingested_at": "2026-12-07T11:01:57.068302Z"
   },
   {
     "schema_version": "0.1.0",
@@ -22161,9 +22161,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.096191Z"
+    "ingested_at": "2026-12-07T11:01:57.068330Z"
   },
   {
     "schema_version": "0.1.0",
@@ -22253,9 +22253,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.096243Z"
+    "ingested_at": "2026-12-07T11:01:57.068370Z"
   },
   {
     "schema_version": "0.1.0",
@@ -22324,9 +22324,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.096289Z"
+    "ingested_at": "2026-12-07T11:01:57.068400Z"
   },
   {
     "schema_version": "0.1.0",
@@ -22381,9 +22381,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.096347Z"
+    "ingested_at": "2026-12-07T11:01:57.068437Z"
   },
   {
     "schema_version": "0.1.0",
@@ -22466,9 +22466,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.096398Z"
+    "ingested_at": "2026-12-07T11:01:57.068467Z"
   },
   {
     "schema_version": "0.1.0",
@@ -22537,9 +22537,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.096444Z"
+    "ingested_at": "2026-12-07T11:01:57.068499Z"
   },
   {
     "schema_version": "0.1.0",
@@ -22601,9 +22601,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.096490Z"
+    "ingested_at": "2026-12-07T11:01:57.068532Z"
   },
   {
     "schema_version": "0.1.0",
@@ -22672,9 +22672,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.096534Z"
+    "ingested_at": "2026-12-07T11:01:57.068561Z"
   },
   {
     "schema_version": "0.1.0",
@@ -22764,9 +22764,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.096580Z"
+    "ingested_at": "2026-12-07T11:01:57.068596Z"
   },
   {
     "schema_version": "0.1.0",
@@ -22842,9 +22842,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.096631Z"
+    "ingested_at": "2026-12-07T11:01:57.068632Z"
   },
   {
     "schema_version": "0.1.0",
@@ -22906,9 +22906,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.096677Z"
+    "ingested_at": "2026-12-07T11:01:57.068668Z"
   },
   {
     "schema_version": "0.1.0",
@@ -22984,9 +22984,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.096726Z"
+    "ingested_at": "2026-12-07T11:01:57.068700Z"
   },
   {
     "schema_version": "0.1.0",
@@ -23083,9 +23083,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.096771Z"
+    "ingested_at": "2026-12-07T11:01:57.068727Z"
   },
   {
     "schema_version": "0.1.0",
@@ -23133,9 +23133,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.096819Z"
+    "ingested_at": "2026-12-07T11:01:57.068763Z"
   },
   {
     "schema_version": "0.1.0",
@@ -23218,9 +23218,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.096867Z"
+    "ingested_at": "2026-12-07T11:01:57.068791Z"
   },
   {
     "schema_version": "0.1.0",
@@ -23275,9 +23275,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.096913Z"
+    "ingested_at": "2026-12-07T11:01:57.068826Z"
   },
   {
     "schema_version": "0.1.0",
@@ -23346,9 +23346,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.096959Z"
+    "ingested_at": "2026-12-07T11:01:57.068855Z"
   },
   {
     "schema_version": "0.1.0",
@@ -23396,9 +23396,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.097010Z"
+    "ingested_at": "2026-12-07T11:01:57.068883Z"
   },
   {
     "schema_version": "0.1.0",
@@ -23438,9 +23438,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.097054Z"
+    "ingested_at": "2026-12-07T11:01:57.068931Z"
   },
   {
     "schema_version": "0.1.0",
@@ -23530,9 +23530,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.097104Z"
+    "ingested_at": "2026-12-07T11:01:57.068963Z"
   },
   {
     "schema_version": "0.1.0",
@@ -23622,9 +23622,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.097150Z"
+    "ingested_at": "2026-12-07T11:01:57.069001Z"
   },
   {
     "schema_version": "0.1.0",
@@ -23700,9 +23700,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.097199Z"
+    "ingested_at": "2026-12-07T11:01:57.069037Z"
   },
   {
     "schema_version": "0.1.0",
@@ -23742,9 +23742,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.097244Z"
+    "ingested_at": "2026-12-07T11:01:57.069076Z"
   },
   {
     "schema_version": "0.1.0",
@@ -23792,9 +23792,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.097290Z"
+    "ingested_at": "2026-12-07T11:01:57.069114Z"
   },
   {
     "schema_version": "0.1.0",
@@ -23842,9 +23842,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.097349Z"
+    "ingested_at": "2026-12-07T11:01:57.069145Z"
   },
   {
     "schema_version": "0.1.0",
@@ -23899,9 +23899,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.097399Z"
+    "ingested_at": "2026-12-07T11:01:57.069180Z"
   },
   {
     "schema_version": "0.1.0",
@@ -23949,9 +23949,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.097447Z"
+    "ingested_at": "2026-12-07T11:01:57.069213Z"
   },
   {
     "schema_version": "0.1.0",
@@ -24006,9 +24006,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.097497Z"
+    "ingested_at": "2026-12-07T11:01:57.069251Z"
   },
   {
     "schema_version": "0.1.0",
@@ -24070,9 +24070,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.097543Z"
+    "ingested_at": "2026-12-07T11:01:57.069289Z"
   },
   {
     "schema_version": "0.1.0",
@@ -24141,9 +24141,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.097594Z"
+    "ingested_at": "2026-12-07T11:01:57.069334Z"
   },
   {
     "schema_version": "0.1.0",
@@ -24212,9 +24212,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.097641Z"
+    "ingested_at": "2026-12-07T11:01:57.069376Z"
   },
   {
     "schema_version": "0.1.0",
@@ -24269,9 +24269,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.097686Z"
+    "ingested_at": "2026-12-07T11:01:57.069422Z"
   },
   {
     "schema_version": "0.1.0",
@@ -24311,9 +24311,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.097732Z"
+    "ingested_at": "2026-12-07T11:01:57.069452Z"
   },
   {
     "schema_version": "0.1.0",
@@ -24396,9 +24396,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.097777Z"
+    "ingested_at": "2026-12-07T11:01:57.069480Z"
   },
   {
     "schema_version": "0.1.0",
@@ -24551,9 +24551,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.097821Z"
+    "ingested_at": "2026-12-07T11:01:57.069518Z"
   },
   {
     "schema_version": "0.1.0",
@@ -24643,9 +24643,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.097867Z"
+    "ingested_at": "2026-12-07T11:01:57.069546Z"
   },
   {
     "schema_version": "0.1.0",
@@ -24735,9 +24735,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.097911Z"
+    "ingested_at": "2026-12-07T11:01:57.069580Z"
   },
   {
     "schema_version": "0.1.0",
@@ -24834,9 +24834,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.097957Z"
+    "ingested_at": "2026-12-07T11:01:57.069609Z"
   },
   {
     "schema_version": "0.1.0",
@@ -24884,9 +24884,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.098002Z"
+    "ingested_at": "2026-12-07T11:01:57.069636Z"
   },
   {
     "schema_version": "0.1.0",
@@ -24955,9 +24955,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.098055Z"
+    "ingested_at": "2026-12-07T11:01:57.069673Z"
   },
   {
     "schema_version": "0.1.0",
@@ -25040,9 +25040,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.098103Z"
+    "ingested_at": "2026-12-07T11:01:57.069704Z"
   },
   {
     "schema_version": "0.1.0",
@@ -25104,9 +25104,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.098149Z"
+    "ingested_at": "2026-12-07T11:01:57.069742Z"
   },
   {
     "schema_version": "0.1.0",
@@ -25175,9 +25175,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.098193Z"
+    "ingested_at": "2026-12-07T11:01:57.069772Z"
   },
   {
     "schema_version": "0.1.0",
@@ -25260,9 +25260,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.098238Z"
+    "ingested_at": "2026-12-07T11:01:57.069800Z"
   },
   {
     "schema_version": "0.1.0",
@@ -25317,9 +25317,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.098282Z"
+    "ingested_at": "2026-12-07T11:01:57.069836Z"
   },
   {
     "schema_version": "0.1.0",
@@ -25402,9 +25402,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.098338Z"
+    "ingested_at": "2026-12-07T11:01:57.069864Z"
   },
   {
     "schema_version": "0.1.0",
@@ -25494,9 +25494,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.098390Z"
+    "ingested_at": "2026-12-07T11:01:57.069906Z"
   },
   {
     "schema_version": "0.1.0",
@@ -25586,9 +25586,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.098438Z"
+    "ingested_at": "2026-12-07T11:01:57.069937Z"
   },
   {
     "schema_version": "0.1.0",
@@ -25650,9 +25650,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.098483Z"
+    "ingested_at": "2026-12-07T11:01:57.069965Z"
   },
   {
     "schema_version": "0.1.0",
@@ -25728,9 +25728,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.098532Z"
+    "ingested_at": "2026-12-07T11:01:57.070003Z"
   },
   {
     "schema_version": "0.1.0",
@@ -25785,9 +25785,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.098579Z"
+    "ingested_at": "2026-12-07T11:01:57.070033Z"
   },
   {
     "schema_version": "0.1.0",
@@ -25856,9 +25856,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.098626Z"
+    "ingested_at": "2026-12-07T11:01:57.070069Z"
   },
   {
     "schema_version": "0.1.0",
@@ -25920,9 +25920,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.098675Z"
+    "ingested_at": "2026-12-07T11:01:57.070098Z"
   },
   {
     "schema_version": "0.1.0",
@@ -26012,9 +26012,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.098721Z"
+    "ingested_at": "2026-12-07T11:01:57.070126Z"
   },
   {
     "schema_version": "0.1.0",
@@ -26118,9 +26118,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.098767Z"
+    "ingested_at": "2026-12-07T11:01:57.070164Z"
   },
   {
     "schema_version": "0.1.0",
@@ -26329,9 +26329,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.098860Z"
+    "ingested_at": "2026-12-07T11:01:57.070193Z"
   },
   {
     "schema_version": "0.1.0",
@@ -26463,9 +26463,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.098917Z"
+    "ingested_at": "2026-12-07T11:01:57.070230Z"
   },
   {
     "schema_version": "0.1.0",
@@ -26527,9 +26527,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.098965Z"
+    "ingested_at": "2026-12-07T11:01:57.070258Z"
   },
   {
     "schema_version": "0.1.0",
@@ -26584,9 +26584,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.099016Z"
+    "ingested_at": "2026-12-07T11:01:57.070286Z"
   },
   {
     "schema_version": "0.1.0",
@@ -26676,9 +26676,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.099069Z"
+    "ingested_at": "2026-12-07T11:01:57.070323Z"
   },
   {
     "schema_version": "0.1.0",
@@ -26768,9 +26768,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.099118Z"
+    "ingested_at": "2026-12-07T11:01:57.070353Z"
   },
   {
     "schema_version": "0.1.0",
@@ -26832,9 +26832,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.099164Z"
+    "ingested_at": "2026-12-07T11:01:57.070387Z"
   },
   {
     "schema_version": "0.1.0",
@@ -26910,9 +26910,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.099210Z"
+    "ingested_at": "2026-12-07T11:01:57.070419Z"
   },
   {
     "schema_version": "0.1.0",
@@ -27002,9 +27002,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.099255Z"
+    "ingested_at": "2026-12-07T11:01:57.070446Z"
   },
   {
     "schema_version": "0.1.0",
@@ -27066,9 +27066,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.099301Z"
+    "ingested_at": "2026-12-07T11:01:57.070482Z"
   },
   {
     "schema_version": "0.1.0",
@@ -27123,9 +27123,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.099362Z"
+    "ingested_at": "2026-12-07T11:01:57.070511Z"
   },
   {
     "schema_version": "0.1.0",
@@ -27194,9 +27194,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.099411Z"
+    "ingested_at": "2026-12-07T11:01:57.070545Z"
   },
   {
     "schema_version": "0.1.0",
@@ -27300,9 +27300,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.099458Z"
+    "ingested_at": "2026-12-07T11:01:57.070576Z"
   },
   {
     "schema_version": "0.1.0",
@@ -27385,9 +27385,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.099505Z"
+    "ingested_at": "2026-12-07T11:01:57.070632Z"
   },
   {
     "schema_version": "0.1.0",
@@ -27449,9 +27449,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.099558Z"
+    "ingested_at": "2026-12-07T11:01:57.070668Z"
   },
   {
     "schema_version": "0.1.0",
@@ -27534,9 +27534,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.099605Z"
+    "ingested_at": "2026-12-07T11:01:57.070700Z"
   },
   {
     "schema_version": "0.1.0",
@@ -27605,9 +27605,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.099651Z"
+    "ingested_at": "2026-12-07T11:01:57.070733Z"
   },
   {
     "schema_version": "0.1.0",
@@ -27662,9 +27662,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.099697Z"
+    "ingested_at": "2026-12-07T11:01:57.070762Z"
   },
   {
     "schema_version": "0.1.0",
@@ -27768,9 +27768,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.099743Z"
+    "ingested_at": "2026-12-07T11:01:57.070797Z"
   },
   {
     "schema_version": "0.1.0",
@@ -27860,9 +27860,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.099789Z"
+    "ingested_at": "2026-12-07T11:01:57.070825Z"
   },
   {
     "schema_version": "0.1.0",
@@ -27924,9 +27924,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.099833Z"
+    "ingested_at": "2026-12-07T11:01:57.070852Z"
   },
   {
     "schema_version": "0.1.0",
@@ -27988,9 +27988,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.099877Z"
+    "ingested_at": "2026-12-07T11:01:57.070887Z"
   },
   {
     "schema_version": "0.1.0",
@@ -28073,9 +28073,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.099925Z"
+    "ingested_at": "2026-12-07T11:01:57.070935Z"
   },
   {
     "schema_version": "0.1.0",
@@ -28144,9 +28144,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.099971Z"
+    "ingested_at": "2026-12-07T11:01:57.070964Z"
   },
   {
     "schema_version": "0.1.0",
@@ -28208,9 +28208,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.100019Z"
+    "ingested_at": "2026-12-07T11:01:57.071004Z"
   },
   {
     "schema_version": "0.1.0",
@@ -28279,9 +28279,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.100064Z"
+    "ingested_at": "2026-12-07T11:01:57.071033Z"
   },
   {
     "schema_version": "0.1.0",
@@ -28343,9 +28343,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.100108Z"
+    "ingested_at": "2026-12-07T11:01:57.071065Z"
   },
   {
     "schema_version": "0.1.0",
@@ -28414,9 +28414,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.100152Z"
+    "ingested_at": "2026-12-07T11:01:57.071098Z"
   },
   {
     "schema_version": "0.1.0",
@@ -28485,9 +28485,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.100197Z"
+    "ingested_at": "2026-12-07T11:01:57.071131Z"
   },
   {
     "schema_version": "0.1.0",
@@ -28542,9 +28542,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.100241Z"
+    "ingested_at": "2026-12-07T11:01:57.071167Z"
   },
   {
     "schema_version": "0.1.0",
@@ -28606,9 +28606,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.100286Z"
+    "ingested_at": "2026-12-07T11:01:57.071195Z"
   },
   {
     "schema_version": "0.1.0",
@@ -28684,9 +28684,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.100344Z"
+    "ingested_at": "2026-12-07T11:01:57.071227Z"
   },
   {
     "schema_version": "0.1.0",
@@ -28762,9 +28762,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.100396Z"
+    "ingested_at": "2026-12-07T11:01:57.071260Z"
   },
   {
     "schema_version": "0.1.0",
@@ -28819,9 +28819,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.100444Z"
+    "ingested_at": "2026-12-07T11:01:57.071288Z"
   },
   {
     "schema_version": "0.1.0",
@@ -28869,9 +28869,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.100496Z"
+    "ingested_at": "2026-12-07T11:01:57.071326Z"
   },
   {
     "schema_version": "0.1.0",
@@ -28926,9 +28926,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.100545Z"
+    "ingested_at": "2026-12-07T11:01:57.071354Z"
   },
   {
     "schema_version": "0.1.0",
@@ -29011,9 +29011,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.100590Z"
+    "ingested_at": "2026-12-07T11:01:57.071385Z"
   },
   {
     "schema_version": "0.1.0",
@@ -29068,9 +29068,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.100636Z"
+    "ingested_at": "2026-12-07T11:01:57.071419Z"
   },
   {
     "schema_version": "0.1.0",
@@ -29125,9 +29125,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.100680Z"
+    "ingested_at": "2026-12-07T11:01:57.071449Z"
   },
   {
     "schema_version": "0.1.0",
@@ -29189,9 +29189,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.100724Z"
+    "ingested_at": "2026-12-07T11:01:57.071484Z"
   },
   {
     "schema_version": "0.1.0",
@@ -29246,9 +29246,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.100770Z"
+    "ingested_at": "2026-12-07T11:01:57.071512Z"
   },
   {
     "schema_version": "0.1.0",
@@ -29324,9 +29324,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.100815Z"
+    "ingested_at": "2026-12-07T11:01:57.071543Z"
   },
   {
     "schema_version": "0.1.0",
@@ -29366,9 +29366,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.100859Z"
+    "ingested_at": "2026-12-07T11:01:57.071575Z"
   },
   {
     "schema_version": "0.1.0",
@@ -29437,9 +29437,9 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.100905Z"
+    "ingested_at": "2026-12-07T11:01:57.071603Z"
   },
   {
     "schema_version": "0.1.0",
@@ -29508,8 +29508,8 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extraction_method": "flat_file",
       "source_dataset_id": null,
-      "extracted_at": "2026-11-30T11:01:36.973450Z"
+      "extracted_at": "2026-12-07T11:01:38.532770Z"
     },
-    "ingested_at": "2026-11-30T11:01:54.100954Z"
+    "ingested_at": "2026-12-07T11:01:57.071640Z"
   }
 ]
