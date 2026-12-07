@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-30T11:02:17.403588+00:00",
+  "generated_at": "2026-12-07T11:02:12.832829+00:00",
   "schema_version": "0.1.0",
   "window_days": 90,
   "sample_limit": 400,
-  "total_inspections": 842,
+  "total_inspections": 800,
   "per_source": {
     "new_york_state": 400,
     "los_angeles_county": 400,
-    "albuquerque_city": 42
+    "albuquerque_city": 0
   },
   "result_breakdown": {
-    "pass": 830,
-    "fail": 12
+    "pass": 796,
+    "fail": 4
   },
   "sources": [
     {
@@ -21,13 +21,13 @@
       "landing_url": "https://health.data.ny.gov/Health/Food-Service-Establishment-Last-Inspection/cnih-y5dw/about_data",
       "extract_state": {
         "status": "success",
-        "at": "2026-11-30T11:01:33.733393+00:00",
+        "at": "2026-12-07T11:01:35.022216+00:00",
         "records": 400,
         "fingerprint": "d2141607b506025f",
         "missing_expected": [],
         "error_report": null,
         "window_days": 90,
-        "cutoff": "2026-09-01",
+        "cutoff": "2026-09-08",
         "dataset_id": "cnih-y5dw"
       }
     },
@@ -38,13 +38,13 @@
       "landing_url": "https://data.lacounty.gov/datasets/19b6607ac82c4512b10811870975dbdc/about",
       "extract_state": {
         "status": "success",
-        "at": "2026-11-30T11:01:36.973450+00:00",
+        "at": "2026-12-07T11:01:38.532770+00:00",
         "records": 400,
         "fingerprint": "29ccd46f295651f5",
         "missing_expected": [],
         "error_report": null,
         "window_days": 90,
-        "cutoff": "2026-09-01",
+        "cutoff": "2026-09-08",
         "violation_rows": 1762
       }
     },
@@ -55,12 +55,12 @@
       "landing_url": "https://www.cabq.gov/environmentalhealth/food-safety/restaurant-inspection-results",
       "extract_state": {
         "status": "success",
-        "at": "2026-11-30T11:01:37.356634+00:00",
-        "records": 42,
+        "at": "2026-12-07T11:01:39.349975+00:00",
+        "records": 0,
         "fingerprint": "5253ecf312f26ac2",
         "missing_expected": [],
         "error_report": null,
-        "report_week": "November 15, 2026 to November 21, 2026",
+        "report_week": "November 22, 2026 to November 28, 2026",
         "scope": "summary_table"
       }
     }
