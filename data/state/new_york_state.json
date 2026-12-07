@@ -3,13 +3,13 @@
   "stages": {
     "extract": {
       "status": "success",
-      "at": "2026-11-30T11:01:33.733393+00:00",
+      "at": "2026-12-07T11:01:35.022216+00:00",
       "records": 400,
       "fingerprint": "d2141607b506025f",
       "missing_expected": [],
       "error_report": null,
       "window_days": 90,
-      "cutoff": "2026-09-01",
+      "cutoff": "2026-09-08",
       "dataset_id": "cnih-y5dw"
     },
     "transform": {
@@ -26,5 +26,5 @@
       "contributed": 400
     }
   },
-  "updated_at": "2026-11-30T11:02:17.404590+00:00"
+  "updated_at": "2026-12-07T11:01:35.022223+00:00"
 }
